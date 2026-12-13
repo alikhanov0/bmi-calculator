@@ -1,0 +1,16 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 350px;
+    margin: 40px auto;
+    padding: 15px;
+}
+input, button {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px;
+    margin: 8px 0 15px;
+}
+p {
+    padding: 10px;
+}
